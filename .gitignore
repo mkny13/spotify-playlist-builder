@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.local
+token.json
+
+# local state
+data/
+*.db
+*.db-journal
+*.db-wal
+
+# scratch
+node_modules/
+.DS_Store
+*.log
+scratch/
