@@ -75,3 +75,6 @@ The exceptions worth asserting on:
 - `normKey()` against remaster/live/feat./accent cases.
 - Vote durability: kill the server mid-session, restart, confirm no votes were lost.
 - The writer's crash safety: rows stay unwritten until Spotify confirms.
+
+## Finishing a task
+When you finish a build or any multi-step task, end your final message with a "Manual steps for the owner" section: a numbered list of anything Mike still has to do (commit, push, deploy, decide, test), or "None".
